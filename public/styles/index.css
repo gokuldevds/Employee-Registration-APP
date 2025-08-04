@@ -1,0 +1,236 @@
+*{
+ margin: 0px;
+ 
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-image: url(/images/bg1.png);
+    background-size:contain;
+    background-size: 100vw;
+     background-position: relative;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 90vw; 
+}
+ 
+h1, h2 {
+    text-align: center;
+    color: #000000;
+}
+
+
+.navbar {
+    background-color: #3498db;
+    padding: 10px 20px;
+    font-size: 15px;
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.navbar-brand {
+    font-size: 30px;
+    font-weight: bolder;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar-nav li {
+    margin-left: 50px;
+}
+
+.navbar-nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 700;
+    background-color:#3498db;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 20px;
+
+}
+
+.navbar-nav a:hover {
+    background-color: antiquewhite;
+    color: #3498db;
+
+}
+.footer {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    /* position: sticky; */
+    bottom: 0;
+    width: 96vw;
+    font-size: 14px;
+    height: fit-content;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+ #listhead
+{
+    margin-top: 10px;
+    background-color: #f4f7f8;
+    color: #3498db;
+    border-radius: 20px;
+    width:90vw;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+   
+    
+
+} 
+
+.cardcontainer{
+    display: flex;
+    
+    padding-left: 10px;
+   margin-bottom: 5px;
+   justify-items: center;
+   align-items: center;
+   width: fit-content;
+}
+.card-body
+{
+    background-color: #ffffff5b;
+    width: 15rem;
+    padding: 10px;
+    
+    
+    
+}
+.bg
+{
+    width: 90vw;
+}
+.cards {
+    display: flex; /* Enables Flexbox for the container */
+    flex-wrap: wrap; /* Allows items to wrap to the next line */
+    gap: 20px; /* Adds space between the cards (adjust as needed) */
+    justify-content: flex-start; /* Aligns items to the start of the container */
+    margin-top: 10px;
+    margin-bottom: 100px;
+    
+    
+}
+
+.col {
+    flex: 1 1 calc(25% - 15px); /* Distributes space for 4 items per row, accounting for gap */
+    /* calc(25% - (gap * 3 / 4)) -- 15px is an approximation for (20px * 3 / 4) */
+    min-width: 200px; /* Optional: ensures cards don't get too small on smaller screens */
+    box-sizing: border-box; /* Ensures padding/border are included in the width */
+}
+
+/* Optional: Add some basic styling for the card container itself */
+.cardcontainer {
+    border: 1px solid #00000000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: rgb(255, 255, 255);
+    height: 100%; /* Ensures all cards in a row have the same height */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    padding: 1px;
+    flex-grow: 1; /* Allows the body to take up available space */
+}
+
+.card-title {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.card-text {
+    font-size: 0.9em;
+    color: #000000;
+    margin-bottom: 5px;
+}
+.center-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+    #listhead {
+      display: flex;
+      justify-content: center;
+      color: #ffffff;
+      background-color: #3498db;
+      padding: 10px;
+    }
+    .addbutton {
+      padding: 10px 20px;
+      font-size: 20px;
+      margin-top: 10px;
+      background-color:#3498db;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .addbutton a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .addbutton:hover {
+      background-color: #042970;
+    }
+    .main
+    {
+       
+        margin-top: 380px;
+        width: 98vw;
+        padding: 10px;
+        border: #000000;
+        background-color: #00000085;
+    }
+    .funbutton
+    {
+        background-color:#3498db ;
+        color: #ffffff;
+        border:none;
+        border-radius: 5px;
+        height: 30px;
+        width: 60px;
+    }

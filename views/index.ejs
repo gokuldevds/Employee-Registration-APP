@@ -1,0 +1,75 @@
+
+     
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HR Doc</title>
+    <link rel="stylesheet" href="/styles/index.css" />
+    
+</head>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="container">
+        <a href="/index" class="navbar-brand">HR Doc</a>
+        <ul class="navbar-nav">
+            <li><a href="/index">Home</a></li>
+            
+             
+            
+            
+        </ul>
+    </div>
+</nav>
+<div class="main">
+  <div class="bg"></div>
+
+    <div class="center-container">
+         <div>
+    <button class="addbutton">
+      <a href="/registration">Click Here for New Registration</a>
+    </button>
+  </div>
+  <br>
+  <div id="listhead">
+    <h3>Employee Details</h3>
+  </div>
+ 
+</div>
+
+<div class="cards">
+    <%for(let i=0;i<employees.length;i++){%>
+    <div class="col">
+      <div class="cardcontainer">
+       
+        <div class="card-body">
+          <h5 class="card-title">Name : <%=employees[i].name%></h5>
+          <p class="card-text">Designation: <%=employees[i].designation%></p>
+          <p class="card-text">Location: <%=employees[i].location%></p>
+          <p class="card-text">Salary: <%=employees[i].salary%> Rs.</p>
+           <form method="POST" action="/remove/<%= employees[i].id %>" style="display:inline;">
+            <button type="submit" class="funbutton">Remove</button>
+          </form>
+          <form method="GET" action="/edit/<%= employees[i].id %>" style="display:inline;">
+            <button type="submit" class="funbutton">Edit</button>
+          </form>
+          
+      
+
+        </div>
+      </div>
+    </div>
+<%}%>
+    </div>
+</div>    
+</div>
+ <footer class="footer">
+    <div class="container">
+        <p>&copy; HRDoc 2025 .<br> All rights reserved.</p>
+    </div>
+</footer>       
+</body>
+</html>
+  
